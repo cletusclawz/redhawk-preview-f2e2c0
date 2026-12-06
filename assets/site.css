@@ -278,3 +278,4 @@ footer a{text-decoration:none}footer a:hover{color:var(--glow)}
 .crowd img{filter:saturate(1.1) contrast(1.05) brightness(1.12)}
 .ev .tm,.ev-foot,.events p,.crew p,footer span,footer nav a{color:rgba(245,236,223,.88)}
 .rolechips span{border-color:rgba(245,236,223,.5);color:#fff8ee}
+.events .ev-empty{grid-column:1/-1;margin:0;padding:22px 24px;border:1px dashed rgba(255,255,255,.45);border-radius:10px;font-size:18px;color:#fff;background:rgba(255,255,255,.06);opacity:1}

@@ -8,15 +8,74 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Redhawk Grille","telephone":"+1-440-354-4040","url":"https://www.redhawkgrille.com/","servesCuisine":"American","priceRange":"$$","acceptsReservations":"True",
-"address":{"@type":"PostalAddress","streetAddress":"7481 Auburn Rd.","addressLocality":"Concord","addressRegion":"OH","postalCode":"44077","addressCountry":"US"},
-"openingHoursSpecification":[
-{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"22:00"},
-{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"23:00"},
-{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"22:00"}],
-"sameAs":["https://www.facebook.com/redhawkgrille"]}
-</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": [
+  "Restaurant",
+  "BarOrPub"
+ ],
+ "@id": "https://www.redhawkgrille.com/#restaurant",
+ "name": "Redhawk Grille",
+ "telephone": "+1-440-354-4040",
+ "url": "https://www.redhawkgrille.com/",
+ "servesCuisine": "American",
+ "priceRange": "$$",
+ "acceptsReservations": "True",
+ "hasMenu": "https://www.redhawkgrille.com/menu/",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "7481 Auburn Rd.",
+  "addressLocality": "Painesville",
+  "addressRegion": "OH",
+  "postalCode": "44077",
+  "addressCountry": "US"
+ },
+ "areaServed": [
+  "Concord",
+  "Painesville",
+  "Mentor",
+  "Lake County, Ohio"
+ ],
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Sunday",
+   "opens": "11:00",
+   "closes": "22:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "opens": "11:00",
+   "closes": "01:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Friday",
+    "Saturday"
+   ],
+   "opens": "11:00",
+   "closes": "02:30"
+  }
+ ],
+ "sameAs": [
+  "https://www.facebook.com/redhawkgrille",
+  "https://www.instagram.com/redhawkgrille/",
+  "https://maps.google.com/?cid=8013420509204874784"
+ ],
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 41.6676058,
+  "longitude": -81.2428311
+ },
+ "hasMap": "https://maps.google.com/?cid=8013420509204874784"
+}</script>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/pages.css">
 <link rel="canonical" href="https://www.redhawkgrille.com/">
@@ -98,10 +157,10 @@
         <div><strong>#1</strong><span>Largest patio around</span></div>
         <div><strong>2</strong><span>Full-service bars</span></div>
         <div><strong>20+</strong><span>Years in the community</span></div>
-        <div><strong>2:30</strong><span>Bar open late, Wed–Sat</span></div>
+        <div><strong>2:30</strong><span>Bar open late, Fri–Sat</span></div>
       </div>
     </div>
-    <div class="ph reveal"><img src="assets/rh-patio-day.jpg" alt="Guests on the Redhawk patio under the pergola and red umbrellas" loading="lazy"><span class="tag">The Patio</span></div>
+    <div class="ph reveal"><img src="assets/fb-patio.jpg" alt="Guests on the Redhawk patio under the pergola and red umbrellas" loading="lazy"><span class="tag">The Patio</span></div>
   </div>
 </section>
 
@@ -115,11 +174,9 @@
       <figure><img src="assets/rh-crowd-party.jpg" alt="A huge crowd cheering for the band on the Redhawk patio" loading="lazy"><figcaption><small>Summer nights</small>Out on the patio</figcaption></figure>
       <figure><img src="assets/rh-band-night.jpg" alt="Guests dancing to a live band on the Redhawk patio" loading="lazy"><figcaption><small>Band nights</small>A packed house</figcaption></figure>
     </div>
-    <div class="ev reveal">
-      <a href="https://www.redhawkgrille.com/event/c4-3/"><div class="dt"><small>Friday</small>Nov 20</div><div class="act">C4</div><div class="tm"><b>8:00 PM</b>Live on stage</div></a>
-      <a href="https://www.redhawkgrille.com/event/4-kings-4/"><div class="dt"><small>Saturday</small>Nov 21</div><div class="act">4 Kings</div><div class="tm"><b>8:00 PM</b>Live on stage</div></a>
-      <a href="https://www.redhawkgrille.com/event/glass-house/"><div class="dt"><small>Friday</small>Nov 27</div><div class="act">Glass House</div><div class="tm"><b>8:00 PM</b>Live on stage</div></a>
-      <a href="https://www.redhawkgrille.com/events-specials/"><div class="dt"><small>Friday</small>Dec 4</div><div class="act">Wayne's World</div><div class="tm"><b>8:00 PM</b>Live on stage</div></a>
+    <div class="ev reveal" data-live-events="https://www.redhawkgrille.com/wp-json/tribe/events/v1/events?per_page=4&start_date=now">
+      <p class="ev-empty">New band dates are posted here as soon as they're booked. Check Facebook for the latest, or call 440.354.4040.</p>
+    </div></a>
     </div>
     <div class="ev-foot reveal"><span>Follow along for new dates and pop-up specials.</span><div class="ctas"><a class="btn btn-g" href="https://www.facebook.com/redhawkgrille">Facebook</a><a class="btn btn-p" href="https://www.redhawkgrille.com/events-specials/">Full Schedule</a></div></div>
   </div>
@@ -194,13 +251,13 @@
 </nav>
 <!-- /SHARED:FOOTER -->
 
-<script>window.HERO_CHAPTERS=[[0, "From the kitchen"], [3.35, "The koi pond"], [6.45, "The big patio"], [8.85, "Off the grill"], [12.15, "The dining room"], [14.05, "Band nights"]]</script>
+<script>window.HERO_CHAPTERS=[[0, "From the kitchen"], [2.85, "The big patio"], [6.15, "Off the grill"], [8.95, "The bar"], [12.25, "Band nights"], [14.0, "Cheers"]]</script>
 <script>
 
-// hours (from redhawkgrille.com/location). Index 0=Sun. [open,close] in decimal hours; close>24 = after midnight.
+// hours (Google Business Profile, confirmed by Chris 2026-12-05). Index 0=Sun. [open,close] in decimal hours; close>24 = after midnight.
 const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-const grille=[[12,22],[11,22],[11,22],[11,22],[11,22],[11,23],[11,23]];
-const bar=[[12,23],[11,24],[11,24],[11,26.5],[11,26.5],[11,26.5],[11,26.5]];
+const grille=[[11,22],[11,22],[11,22],[11,22],[11,22],[11,23],[11,23]];
+const bar=[[11,22],[11,25],[11,25],[11,25],[11,25],[11,26.5],[11,26.5]];
 const fmt=h=>{h=h%24;const m=Math.round((h%1)*60),hr=Math.floor(h),ap=hr>=12?'pm':'am',h12=hr%12||12;return h12+(m?':'+String(m).padStart(2,'0'):'')+ap};
 function fill(id,t){const dl=document.getElementById(id),today=new Date().getDay();
   [1,2,3,4,5,6,0].forEach(d=>{const c=d===today?' class="today"':'';dl.insertAdjacentHTML('beforeend',`<dt${c}>${days[d].slice(0,3)}</dt><dd${c}>${fmt(t[d][0])} – ${t[d][1]===24?'midnight':fmt(t[d][1])}</dd>`)})}
