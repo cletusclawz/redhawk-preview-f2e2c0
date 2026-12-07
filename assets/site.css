@@ -283,4 +283,4 @@ footer a{text-decoration:none}footer a:hover{color:var(--glow)}
 .crowd .vid-play{display:none;position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);z-index:3;width:72px;height:72px;border-radius:50%;border:2px solid #fff;background:rgba(20,17,16,.55);color:#fff;font-size:28px;line-height:1;padding-left:6px;cursor:pointer}
 .crowd figure.needs-tap .vid-play{display:block}
 
-.crowd-r{grid-template-columns:1fr 1.4fr;margin-top:-26px}.crowd-r figure:last-child{aspect-ratio:16/9}@media(max-width:900px){.crowd-r{grid-template-columns:1fr}}
+.crowd-r{grid-template-columns:1fr 1.4fr;margin-top:-26px}.crowd-r figure:last-child{aspect-ratio:16/9}.crowd-r figure:first-child{aspect-ratio:auto}@media(max-width:900px){.crowd-r{grid-template-columns:1fr}.crowd-r figure:first-child{aspect-ratio:16/9}}
